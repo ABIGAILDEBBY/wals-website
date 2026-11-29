@@ -6,18 +6,18 @@
 
 Design ideas for giving the website of the We Are Liberating Societies Foundation a modern touch.
 
-[![Deploy](https://github.com/ABIGAILDEBBY/wals-website/actions/workflows/deploy.yml/badge.svg)](https://github.com/ABIGAILDEBBY/wals-website/actions/workflows/deploy.yml)
+[![Deploy](https://github.com/Wals-Foundation/wals-website/actions/workflows/deploy.yml/badge.svg)](https://github.com/Wals-Foundation/wals-website/actions/workflows/deploy.yml)
 ![HTML, CSS and JavaScript](https://img.shields.io/badge/built%20with-HTML%2C%20CSS%20%26%20JavaScript-0F1F2E)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-A9814F)
 
-**[View the live previews](https://abigaildebby.github.io/wals-website/)** &nbsp;·&nbsp; [Design A](https://abigaildebby.github.io/wals-website/design-a/) &nbsp;·&nbsp; [Design B](https://abigaildebby.github.io/wals-website/design-b/) &nbsp;·&nbsp; [Official website](https://www.walsfoundation.org/)
+**[View the live previews](https://wals-foundation.github.io/wals-website/)** &nbsp;·&nbsp; [Design A](https://wals-foundation.github.io/wals-website/design-a/) &nbsp;·&nbsp; [Design B](https://wals-foundation.github.io/wals-website/design-b/) &nbsp;·&nbsp; [Official website](https://www.walsfoundation.org/)
 
 </div>
 
 > [!IMPORTANT]
 > This is a **design preview**, not the official WALS Foundation website. It does not take payments, and its forms do not send or store anything. To support the foundation, visit [walsfoundation.org](https://www.walsfoundation.org/).
 
-<a href="https://abigaildebby.github.io/wals-website/"><img src="docs/screenshots/choice-page.jpg" alt="The page where reviewers compare Design A and Design B"></a>
+<a href="https://wals-foundation.github.io/wals-website/"><img src="docs/screenshots/choice-page.jpg" alt="The page where reviewers compare Design A and Design B"></a>
 
 ## Contents
 
@@ -36,7 +36,7 @@ Both share the same content and pages, so reviewers can focus on the look and fe
 
 | Design A: Ink and ivory | Design B: WALS blue |
 | :---: | :---: |
-| <a href="https://abigaildebby.github.io/wals-website/design-a/"><img src="docs/screenshots/design-a.jpg" alt="Design A home page"></a> | <a href="https://abigaildebby.github.io/wals-website/design-b/"><img src="docs/screenshots/design-b.jpg" alt="Design B home page"></a> |
+| <a href="https://wals-foundation.github.io/wals-website/design-a/"><img src="docs/screenshots/design-a.jpg" alt="Design A home page"></a> | <a href="https://wals-foundation.github.io/wals-website/design-b/"><img src="docs/screenshots/design-b.jpg" alt="Design B home page"></a> |
 | A calm, editorial style: deep ink, warm ivory, serif headlines and a bronze accent. | A brighter style led by the logo blue, with rounded shapes and bold headlines. |
 
 ## What is inside
@@ -72,7 +72,7 @@ Many photographs load from the storage used by the current official website, so 
 You need [Node.js](https://nodejs.org/) 22 or later and Python 3. There is nothing to install and no build step.
 
 ```bash
-git clone https://github.com/ABIGAILDEBBY/wals-website.git
+git clone https://github.com/Wals-Foundation/wals-website.git
 cd wals-website
 npm start
 ```
