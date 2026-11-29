@@ -74,8 +74,10 @@ You need [Node.js](https://nodejs.org/) 22 or later and Python 3. There is nothi
 ```bash
 git clone https://github.com/ABIGAILDEBBY/wals-website.git
 cd wals-website
-npm start      # preview at http://localhost:8000 (press Ctrl+C to stop)
+npm start
 ```
+
+Then open <http://localhost:8000>. Press Ctrl+C to stop the preview.
 
 The preview server keeps that terminal busy. To run the checks while it is running, open a second terminal in the same folder:
 
@@ -85,15 +87,14 @@ npm test
 
 ## Project structure
 
-```text
-site/                  everything that gets published
-  index.html           the page for comparing designs
-  design-a/            Ink and ivory (HTML, CSS, JavaScript, data)
-  design-b/            WALS blue
-tests/                 automated checks, using Node's built-in test runner
-docs/screenshots/      images used in this README
-.github/               workflows and the pull request template
-```
+| Folder | What it holds |
+| --- | --- |
+| `site/` | Everything that gets published, including the page for comparing designs |
+| `site/design-a/` | Ink and ivory: HTML, CSS, JavaScript and data |
+| `site/design-b/` | WALS blue: HTML, CSS, JavaScript and data |
+| `tests/` | Automated checks, using Node's built-in test runner |
+| `docs/screenshots/` | Images used in this README |
+| `.github/` | Workflows and the pull request template |
 
 ## Quality and safety
 
