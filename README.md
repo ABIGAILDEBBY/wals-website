@@ -74,8 +74,13 @@ You need [Node.js](https://nodejs.org/) 22 or later and Python 3. There is nothi
 ```bash
 git clone https://github.com/ABIGAILDEBBY/wals-website.git
 cd wals-website
-npm start      # preview at http://localhost:8000
-npm test       # run all checks
+npm start      # preview at http://localhost:8000 (press Ctrl+C to stop)
+```
+
+The preview server keeps that terminal busy. To run the checks while it is running, open a second terminal in the same folder:
+
+```bash
+npm test
 ```
 
 ## Project structure
