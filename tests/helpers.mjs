@@ -6,7 +6,7 @@ import vm from 'node:vm';
 export const ROOT = fileURLToPath(new URL('..', import.meta.url));
 export const SITE = join(ROOT, 'site');
 export const DESIGNS = ['design-a', 'design-b'];
-export const LIVE_URL = 'https://abigaildebby.github.io/wals-website/';
+export const LIVE_URL = 'https://wals-foundation.github.io/wals-website/';
 
 export const read = (...parts) => readFileSync(join(...parts), 'utf8');
 
